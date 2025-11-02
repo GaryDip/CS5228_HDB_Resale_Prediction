@@ -310,7 +310,7 @@ def main():
     """
     Main function to process training and test datasets with geocoding.
     """
-    os.environ["GOOGLE_MAPS_API_KEY"] = "AIzaSyAuHZ8DLJ7Qb3gPhsq92VMzcrthsyHkTqI"
+    os.environ["GOOGLE_MAPS_API_KEY"] = ""
     api_key = os.environ.get("GOOGLE_MAPS_API_KEY")
     if not api_key:
         print("Error: GOOGLE_MAPS_API_KEY environment variable not set")
