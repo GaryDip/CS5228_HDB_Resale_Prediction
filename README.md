@@ -6,6 +6,8 @@
 
 ## 👥 Authors  
 
+Team 5 - Goose goose duck
+
 | Name | Email | Affiliation |
 |------|--------|-------------|
 | **E Ertai** | ertai.e@u.nus.edu | NUS School of Computing |
